@@ -1,0 +1,603 @@
+﻿/* CONFIGURACION GENERAL */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF8EB;
+    font-family: Arial, sans-serif;
+}
+
+/* MENU DE NAVEGACION */
+
+.menu-navidad {
+    background-color: #062920;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 7%;
+    border-bottom: 2px solid #D4AF37;
+}
+
+/* LOGO DE LA TIENDA */
+
+.logo-tienda a {
+    color: #FFD98A;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* OPCIONES DEL MENU */
+
+.opciones-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+    .opciones-menu a {
+        color: white;
+        text-decoration: none;
+        font-size: 17px;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+
+        /* EFECTO AL PASAR EL MOUSE */
+
+        .opciones-menu a:hover {
+            color: #FFD98A;
+        }
+
+/* CONTENIDO PRINCIPAL */
+
+.contenido-principal {
+    min-height: 80vh;
+}
+
+/* PIE DE PAGINA */
+
+.pie-pagina {
+    background-color: #062920;
+    color: #FFD98A;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #D4AF37;
+}
+
+    .pie-pagina p {
+        margin: 0;
+    }
+
+/* PORTADA NAVIDEÑA */
+
+.portada-navidad {
+    background-image: url('../Imagenes/Fondos/portada.png');
+    background-color: #031C10;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* CONTENIDO DE LA PORTADA */
+
+.contenido-portada {
+    max-width: 550px;
+    position: relative;
+    z-index: 2;
+}
+    /* TITULO DE LA PORTADA */
+
+    .contenido-portada h1 {
+        color: #FFD98A;
+        font-family: Georgia, serif;
+        font-size: 85px;
+        font-weight: normal;
+        line-height: 1.1;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 8px black;
+    }
+
+    /* TITULO DE LA PORTADA */
+
+    .contenido-portada h1 {
+        color: #FFD98A;
+        font-family: Georgia, serif;
+        font-size: 85px;
+        font-weight: normal;
+        line-height: 1.1;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 8px black;
+    }
+
+    /* DESCRIPCION DE LA PORTADA */
+
+    .contenido-portada p {
+        color: #FFF8EB;
+        font-family: Georgia, serif;
+        font-size: 24px;
+        font-style: italic;
+        margin-bottom: 35px;
+        text-shadow: 2px 2px 5px black;
+    }
+
+/* BOTON VER JUGUETES */
+
+.boton-juguetes {
+    display: inline-block;
+    background: linear-gradient( to bottom, #FFE4A3, #D4AF37 );
+    color: #031C10;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+    /* EFECTO DEL BOTON */
+
+    .boton-juguetes:hover {
+        transform: scale(1.08);
+        color: #031C10;
+        box-shadow: 0px 0px 20px #FFD98A;
+    }
+
+/* SECCION DE JUGUETES */
+
+.seccion-juguetes {
+    background-color: #FFF8EB;
+    padding: 50px 5%;
+    text-align: center;
+}
+
+    .seccion-juguetes h2 {
+        color: #062920;
+        font-family: Georgia, serif;
+        font-size: 45px;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+/* DESPLAZAMIENTO SUAVE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* CONTENEDOR DE LOS PRODUCTOS */
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* TARJETA DE CADA PRODUCTO */
+
+.tarjeta-producto {
+    background-color: white;
+    border: 2px solid #D4AF37;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+    /* EFECTO DE LAS TARJETAS */
+
+    .tarjeta-producto:hover {
+        transform: translateY(-5px);
+    }
+
+    /* IMAGEN DEL PRODUCTO */
+
+    .tarjeta-producto img {
+        width: 100%;
+        height: 200px;
+        object-fit: contain;
+        border-radius: 15px;
+        margin-bottom: 15px;
+    }
+
+    /* NOMBRE DEL PRODUCTO */
+
+    .tarjeta-producto h3 {
+        color: #062920;
+        font-family: Georgia, serif;
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+/* DESCRIPCION DEL PRODUCTO */
+
+.descripcion-producto {
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+
+/* PRECIO DEL PRODUCTO */
+
+.precio-producto {
+    color: #8B2021;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: auto;
+    margin-bottom: 10px;
+}
+
+/* EXISTENCIAS DEL PRODUCTO */
+
+.existencias-producto {
+    color: #062920;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* BOTON AGREGAR AL CARRITO */
+
+.boton-agregar {
+    background-color: #062920;
+    color: #FFD98A;
+    border: none;
+    border-radius: 25px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    max-width: none;
+    align-self: center;
+    max-width: none;
+    align-self: center;
+}
+
+    .boton-agregar:hover {
+        background-color: #8B2021;
+    }
+
+    .boton-agregar:disabled {
+        cursor: default;
+    }
+
+
+/* REGISTRO DE CLIENTES*/
+
+.contenedor-registro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+/* TARJETA DEL FORMULARIO */
+
+.formulario-registro {
+    background-color: white;
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    border: 2px solid #D4AF37;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+    /* TITULO DEL REGISTRO */
+
+    .formulario-registro h1 {
+        color: #062920;
+        font-family: Georgia, serif;
+        font-size: 38px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .formulario-registro p {
+        color: #555555;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+/* CAMPOS DEL FORMULARIO */
+
+.campo-registro {
+    margin-bottom: 18px;
+}
+
+    .campo-registro label {
+        display: block;
+        color: #062920;
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+
+    .campo-registro input {
+        width: 100%;
+        max-width: none;
+        padding: 12px;
+        border: 1px solid #CCCCCC;
+        border-radius: 8px;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+/* CONTENEDOR DE BOTONES */
+
+.botones-registro {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* BOTON REGISTRAR */
+
+.boton-registrar {
+    background-color: #062920;
+    color: #FFD98A;
+    width: 50%;
+    max-width: none;
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .boton-registrar:hover {
+        background-color: #14532D;
+    }
+
+/* BOTON LIMPIAR */
+
+.boton-limpiar {
+    background-color: #8B2021;
+    color: white;
+    width: 50%;
+    max-width: none;
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .boton-limpiar:hover {
+        Background-color: #B52B2B;
+    }
+
+/* MENSAJE DEL REGISTRO */
+
+.mensaje-registro {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/*CARRITO DE COMPRAS*/
+
+.contenedor-carrito {
+    background-color: white;
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 35px;
+    border: 2px solid #D4AF37;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+    overflow-x: auto;
+}
+
+    .contenedor-carrito h1 {
+        color: #062920;
+        font-family: Georgia, serif;
+        text-align: center;
+        font-weight: bold;
+        margin-bottom: 35px;
+    }
+
+/* TABLA */
+
+.tabla-carrito {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+    .tabla-carrito th {
+        background-color: #062920;
+        color: #FFD98A;
+        padding: 18px;
+        text-align: center;
+    }
+
+    .tabla-carrito td {
+        padding: 18px;
+        text-align: center;
+        border-bottom: 1px solid #DDDDDD;
+    }
+
+    .tabla-carrito tr:hover {
+        background-color: #FFF8EB;
+    }
+
+    /* ELIMINAR PRODUCTO */
+
+    .tabla-carrito a {
+        color: #8B2021;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+        .tabla-carrito a:hover {
+            text-decoration: underline;
+        }
+
+/* TOTAL */
+
+.total-carrito {
+    text-align: right;
+    font-size: 28px;
+    font-weight: bold;
+    color: #062920;
+    margin-top: 30px;
+}
+
+/* BOTONES */
+
+.botones-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+    .botones-carrito .boton-limpiar {
+        width: auto;
+        padding: 15px 30px;
+    }
+
+/* IDENTIFICAR CLIENTE */
+
+.cliente-carrito {
+    background-color: #FFF8EB;
+    padding: 25px;
+    margin-top: 30px;
+    border: 1px solid #D4AF37;
+    border-radius: 15px;
+}
+
+    .cliente-carrito h2 {
+        color: #062920;
+        font-family: Georgia, serif;
+        font-size: 26px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    .cliente-carrito label {
+        display: block;
+        color: #062920;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+/* CAMPO DE BUSQUEDA */
+
+.buscar-cliente {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+    .buscar-cliente input[type="text"] {
+        width: 100%;
+        max-width: 350px;
+        padding: 12px;
+        border: 1px solid #CCCCCC;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+
+        .buscar-cliente input[type="text"]:focus {
+            outline: none;
+            border-color: #D4AF37;
+            box-shadow: 0px 0px 5px #D4AF37;
+        }
+/* BOTON BUSCAR CLIENTE */
+
+.boton-buscar {
+    background-color: #062920;
+    color: #FFD98A;
+    border: none;
+    border-radius: 25px;
+    padding: 13px 30px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+    .boton-buscar:hover {
+        background-color: #14532D;
+    }
+
+/* RESULTADO DE LA BUSQUEDA */
+
+.resultado-cliente {
+    display: block;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.cliente-carrito p {
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+.cliente-carrito a {
+    color: #8B2021;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+    .cliente-carrito a:hover {
+        text-decoration: underline;
+    }
+
+/* BOTON CONFIRMAR COMPRA */
+
+.boton-confirmar {
+    background-color: #062920;
+    color: #FFD98A;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 2px solid #D4AF37;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+    .boton-confirmar:hover {
+        background-color: #14532D;
+    }
+
+/* IDENTIDAD DE DISTRIBUIDORA JOHAN */
+
+.festival {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+    font-style: italic;
+    color: #FFF8EB;
+    letter-spacing: 3px;
+    text-align: center;
+}
